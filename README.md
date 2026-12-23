@@ -262,4 +262,4 @@ http://<本机IP>:8080/?token=<token>
 
 ## 许可证
 
-MIT，见 [LICENSE](LICENSE)。
+MITNC-1.0（MIT + NO CLAUDE，source-available 自定义许可），见 [LICENSE](LICENSE)。SPDX: `LicenseRef-MITNC-1.0`。
